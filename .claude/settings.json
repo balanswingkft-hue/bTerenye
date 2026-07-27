@@ -1,0 +1,14 @@
+{
+  "permissions": {
+    "allow": [
+      "mcp__Gmail__create_draft",
+      "mcp__Gmail__update_draft",
+      "mcp__Gmail__label_thread",
+      "mcp__Gmail__create_label",
+      "mcp__4569a795-21be-4abb-a060-5604b315a818__create_draft",
+      "mcp__4569a795-21be-4abb-a060-5604b315a818__update_draft",
+      "mcp__4569a795-21be-4abb-a060-5604b315a818__label_thread",
+      "mcp__4569a795-21be-4abb-a060-5604b315a818__create_label"
+    ]
+  }
+}
